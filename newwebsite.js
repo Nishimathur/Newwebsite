@@ -15,8 +15,6 @@ function display(Data) {
          </div>
         `
     }
-
-    // ✅ Yaha par event listener lagao (jab cards ban gaye uske baad)
     let readbtn = document.querySelectorAll(".readbtn")
     let descard = document.getElementById("descard")
     readbtn.forEach(button => {
